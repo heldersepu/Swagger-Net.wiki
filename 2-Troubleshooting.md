@@ -103,13 +103,9 @@ You can use BasicAuth, __ApiKey__ or __OAuth2__ options to describe security sch
 httpConfiguration
      .EnableSwagger(c =>
          {
-             //c.BasicAuth("basic")
-             //    .Description("Basic HTTP Authentication");
+             //c.BasicAuth("basic").Description("Basic HTTP Authentication");
 
-             //c.ApiKey("apiKey")
-             //    .Description("API Key Authentication")
-             //    .Name("apiKey")
-             //    .In("header");
+             //c.ApiKey("apiKey", "header", "API Key Authentication");
 
              c.OAuth2("oauth2")
                  .Description("OAuth2 Implicit Grant")
